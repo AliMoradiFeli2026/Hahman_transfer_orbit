@@ -1,0 +1,53 @@
+# Hohmann Transfer Orbit Simulation
+
+## Project Overview
+
+This project implements a Hohmann transfer maneuver using MATLAB to transfer a spacecraft from an initial Low Earth Orbit (LEO) at 500 km altitude to a higher circular orbit at 36,000 km altitude.
+
+The simulation uses classical orbital mechanics and the two-body gravitational model to calculate the required orbital velocities, transfer trajectory, and velocity changes.
+
+## Key Features
+
+- Calculation of initial and final circular orbital velocities.
+- Design of the Hohmann transfer trajectory.
+- Calculation of transfer orbit semi-major axis and eccentricity.
+- Computation of the required Delta-V for both impulsive maneuvers.
+- Estimation of the transfer time.
+- Two-dimensional visualization of the initial, transfer, and final orbits.
+
+## Mathematical Model
+
+The simulation is based on the vis-viva equation:
+
+\[
+v=\sqrt{\mu\left(\frac{2}{r}-\frac{1}{a}\right)}
+\]
+
+The total velocity increment is:
+
+\[
+\Delta V_{total}=|\Delta V_1|+|\Delta V_2|
+\]
+
+## Tools and Technologies
+
+- MATLAB
+- Classical Orbital Mechanics
+- Two-Body Dynamics
+- Hohmann Transfer Analysis
+
+## Assumptions
+
+- Earth is modeled as a spherical central gravitational body.
+- Two-body gravitational dynamics are assumed.
+- Both initial and final orbits are circular and coplanar.
+- Maneuvers are instantaneous (impulsive burns).
+- Atmospheric drag and other orbital perturbations are neglected.
+
+## Repository Contents
+
+- `Hohmann_Transfer.m`: MATLAB implementation and orbital visualization.
+
+## Author
+
+Ali Moradi-Feli
